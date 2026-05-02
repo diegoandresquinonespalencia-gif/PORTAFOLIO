@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5fbff;
+    color: #1a1a1a;
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+    background: white;
+}
+
+.nav h2 span {
+    color: #00bfff;
+}
+
+.nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+/* TEXTO */
+.text {
+    max-width: 500px;
+}
+
+/* BADGE */
+.badge {
+    background: #dff6ff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #0077b6;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* TITULO */
+h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: #00bfff;
+}
+
+/* PARRAFO */
+p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* BOTONES */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid #00bfff;
+    text-decoration: none;
+    color: #00bfff;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00bfff;
+    color: white;
+}
+
+.btn.primary {
+    background: #00bfff;
+    color: white;
+}
+
+/* IMAGEN */
+.image img {
+    width: 400px;
+    border-radius: 20px;
+}
